@@ -1,0 +1,96 @@
+
+body{
+    background: #F5F5F5F5;
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 13px;
+    width: 375px;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
+.section-intro img{
+
+    border-radius: 50%;
+    width: 34px;
+    height: 34px;
+    margin-right: 10px;
+
+}
+
+
+
+.interaction-elements img{
+    width: 30px;
+    height: 30px;
+    padding: 10px 5px;
+}
+
+
+
+.container{
+    display: flex;
+    justify-content: space-between;
+}
+
+.container-poster{
+    width: 375px;
+}
+
+.logo-img{
+    width: 130px;
+    height: 35px;
+    margin: 10px;
+}
+
+.user-avatar{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    margin: 10px;
+}
+
+
+.section-intro{
+    background-color: white;
+    display: flex;
+    padding: 10px;
+
+}
+
+.section-intro p{
+    margin: 0;
+}
+
+.section-post{
+    width: 375px;
+    background: white;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+header{
+
+    background-color: white;
+    width: 375px;
+    margin-bottom: 5px;
+
+}
+
+
+.post-img{
+    width: 375px;
+    height: 375px;
+
+}
+
+.section-post p{
+    margin-left: 10px;
+    margin-top: 0;
+
+}
+
+
+.text-small{
+    font-size: 12px;
+}
